@@ -604,7 +604,7 @@ The following strategy secures approximately *30 internal videos* stored in Amaz
 
 ## Security Architecture
 
-![Amazon S3 Security Strategy](screenshots/08-s3-security-strategy.jpeg)
+![Amazon S3 Security Strategy](screenshots/08-s3-security-stratergy.jpeg)
 
 *Figure 8:* Amazon S3 security architecture showing IAM, AWS KMS, Bucket Policies, CloudTrail, and CloudWatch protecting sensitive video content.
 
